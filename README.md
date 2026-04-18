@@ -1,10 +1,18 @@
-# ShelfStack - Library Management System (JS Version) 
 
-هذا المشروع هو الجزء الأول من حل المهمة الخامسة، تم بناؤه باستخدام **JavaScript (ES6+)** مع تطبيق مفاهيم البرمجة الكائنية (OOP).
+# ShelfStack - Library Management System (TS Version) 🏗️
 
-## 🚀 كيفية التشغيل (Quick Start)
+هذا المشروع هو تطبيق متقدم لنظام إدارة المكتبة باستخدام **TypeScript**. تم تصميم النظام ليعمل من خلال دورة حياة برمجية احترافية (Build Process) تفصل بين كود التطوير وكود التشغيل.
 
-بما أن هذه النسخة هي نسخة JavaScript خام، لا تحتاج لتثبيت مكتبات خارجية. يمكنك التشغيل مباشرة باستخدام Node.js:
+---
 
+## 🛠️ دليل خطوات التشغيل (Setup & Execution)
+
+بما أننا نستخدم مكتبات **Node.js** و **TypeScript**، يرجى اتباع الخطوات التالية بالترتيب:
+
+### 1️⃣ تثبيت المكتبات (Install Dependencies)
+أول خطوة هي تحميل المكتبات اللازمة (مثل المترجم وأدوات TypeScript) عبر npm:
 ```bash
-node index.js
+npm install
+npm run build
+node dist/library.js
+```
